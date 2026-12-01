@@ -157,10 +157,10 @@ packages:
     dependency: "direct main"
     description:
       name: libcompress
-      sha256: ec527b228ddcfa14faaddf41263e880eed0159f095743203562fea947107c2f5
+      sha256: d7dd22f88a15c69a5aa5618ca35d850b3d04203a225a4c05ca76780acbbeb4b3
       url: "https://pub.dev"
     source: hosted
-    version: "1.2.1"
+    version: "2.4.0"
   lints:
     dependency: "direct dev"
     description:
